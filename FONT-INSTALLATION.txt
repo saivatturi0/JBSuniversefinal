@@ -1,0 +1,11 @@
+Typography note
+================
+The reference attachment is a screenshot/specimen of the font "Little Turtle", not the
+actual .TTF/.OTF font file. The site is configured to load:
+  assets/fonts/LittleTurtle.ttf
+
+That font file was not included in the uploaded materials, so the current package uses
+the Google Fonts "Short Stack" fallback until the correctly licensed Little Turtle
+font file is placed at the path above. The font listing indicates personal-use-only
+licensing; obtain the designer's commercial/web-embedding permission before using it
+on a business website.
